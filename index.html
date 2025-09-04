@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Birthday Invitation</title>
+  <style>
+    body {
+      background-color: #004d40;
+      color: #ffeb3b;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      text-align: center;
+      padding: 40px;
+    }
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+    .details {
+      font-size: 1.2em;
+      margin-bottom: 30px;
+    }
+    form {
+      background-color: #00695c;
+      padding: 20px;
+      border-radius: 10px;
+      display: inline-block;
+      color: #ffffff;
+    }
+    input, select, button {
+      display: block;
+      margin: 10px auto;
+      padding: 10px;
+      width: 80%;
+      border-radius: 5px;
+      border: none;
+      font-size: 1em;
+    }
+    button {
+      background-color: #ffeb3b;
+      color: #004d40;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #fdd835;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎉 You're Invited! 🎉</h1>
+  <div class="details">
+    <p>Join us for a fun birthday celebration!</p>
+    <p><strong>Date:</strong> September 8, 2025 | <strong>Time:</strong> 3PM</p>
+    <p><strong>Location:</strong> AHA HOTEL</p>
+  </div>
+
+  <form>
+    <label for="name">Your Name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Your Email:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="attendance">Will you attend?</label>
+    <select id="attendance" name="attendance" required>
+      <option value="">Select...</option>
+      <option value="yes">Yes</option>
+      <option value="no">No</option>
+      <option value="maybe">Maybe</option>
+    </select>
+
+    <button type="submit">Submit RSVP</button>
+  </form>
+</body>
+</html>
